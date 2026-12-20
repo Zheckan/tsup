@@ -1,0 +1,30 @@
+{
+  "name": "tsup",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chromium extension that restores Chrome's native right-click image menu on X/Twitter photos.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "package": "bun scripts/package.ts",
+    "test": "bun test src scripts",
+    "test:browser": "bun run build && python3 scripts/check-extension.py",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --deny-warnings src scripts",
+    "lint:fix": "oxlint --fix --deny-warnings src scripts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify": "bun run lint && bun run format:check && bun run typecheck && bun run test && bun run build",
+    "check": "bun run verify",
+    "fix": "bun run lint:fix && bun run format && bun run verify"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "@types/chrome": "^0.3.4",
+    "happy-dom": "^20.0.11",
+    "oxlint": "^1.86.0",
+    "prettier": "^3.9.9",
+    "typescript": "^7.0.2"
+  }
+}
