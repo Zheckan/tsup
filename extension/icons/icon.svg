@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#16161A" />
+  <g transform="translate(-4 6)">
+    <path
+      d="M100 50L90 45C86 41 82 40 78 40L70 31L72 42C69 44 67 46 66 49C58 52 46 58 36 66L14 74L24 80L36 78C46 90 70 92 82 80C88 74 90 66 90 55Z"
+      fill="#FF4DB8"
+      transform="translate(5 5)"
+    />
+    <path
+      d="M100 50L90 45C86 41 82 40 78 40L70 31L72 42C69 44 67 46 66 49C58 52 46 58 36 66L14 74L24 80L36 78C46 90 70 92 82 80C88 74 90 66 90 55Z"
+      fill="#FFFFFF"
+    />
+    <circle cx="82" cy="48" r="3" fill="#16161A" />
+    <g transform="rotate(10 101 72)">
+      <rect x="90" y="63" width="22" height="18" rx="3" fill="#FF4DB8" />
+      <polygon points="93,78 99,70 103,74 106,71 110,78" fill="#16161A" />
+    </g>
+  </g>
+</svg>

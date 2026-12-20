@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+dist/
+release/
+.preview/
+test-results/
+__pycache__/
+bun.lock
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+docs/project-guides/

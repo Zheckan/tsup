@@ -1,0 +1,47 @@
+/* Keep photo <img> layers hit-testable for Chrome's native image context menu
+   ("Copy image", "Save image as...", "Open image in new tab") without changing
+   visual cropping or covering interactive overlay controls. */
+
+[data-testid='tweetPhoto']:not(:has(video, [data-testid='videoPlayer'])) img,
+[data-testid='card.layoutLarge.media']:not(
+    :has(video, [data-testid='videoPlayer'])
+  )
+  img,
+[data-testid='card.layoutSmall.media']:not(
+    :has(video, [data-testid='videoPlayer'])
+  )
+  img,
+[data-testid='swipe-to-dismiss']:not(:has(video, [data-testid='videoPlayer']))
+  img,
+[aria-modal='true'] img[src*='pbs.twimg.com/'],
+[aria-modal='true'] img[src*='ton.x.com/'],
+[aria-modal='true'] img[src*='ton.twitter.com/'] {
+  pointer-events: auto !important;
+  z-index: 0 !important;
+}
+
+[data-testid='tweetPhoto']:has(img):not(
+    :has(video, [data-testid='videoPlayer'])
+  )
+  div[style*='background-image']:not(
+    :has(img, button, a, [role='button'], [role='link'])
+  ),
+[data-testid='card.layoutLarge.media']:has(img):not(
+    :has(video, [data-testid='videoPlayer'])
+  )
+  div[style*='background-image']:not(
+    :has(img, button, a, [role='button'], [role='link'])
+  ),
+[data-testid='card.layoutSmall.media']:has(img):not(
+    :has(video, [data-testid='videoPlayer'])
+  )
+  div[style*='background-image']:not(
+    :has(img, button, a, [role='button'], [role='link'])
+  ) {
+  pointer-events: none !important;
+}
+
+[data-testid='tweetPhoto']
+  :is(button, a, [role='button'], [role='link']):not(:has(img)) {
+  z-index: 1;
+}
