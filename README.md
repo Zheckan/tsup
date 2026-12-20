@@ -1,3 +1,7 @@
+<p>
+  <img src="extension/icons/icon128.png" alt="Tsup logo" width="64" height="64" />
+</p>
+
 # Tsup
 
 Tsup (`цупнути`, to playfully swipe something) is a Chromium extension that brings back the browser's native right-click menu on X and Twitter photos. Right-click a photo on `x.com` or `twitter.com` and you get **Copy image**, **Save image as...**, and **Open image in new tab** instead of X's custom menu.
