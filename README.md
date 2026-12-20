@@ -8,7 +8,7 @@ Tsup (`цупнути`, to playfully swipe something) is a Chromium extension th
 
 ## What it fixes
 
-X breaks native photo right-clicks in two places:
+Twitter (X) breaks native photo right-clicks in two places:
 
 1. A React `contextmenu` listener intercepts right-clicks on photos and replaces Chrome's menu with X's popup ("Copy photo link", "Post photo").
 2. React Native Web renders photo `<img>` tags behind other layers (`z-index: -1`), so even when the native menu opens, hit-testing can land on a `<div>` instead of the `<img>` and omit **Copy image**.
